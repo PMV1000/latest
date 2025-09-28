@@ -1,0 +1,473 @@
+main{
+    width: 100%;
+    height: auto;
+    padding: 130px ;
+}
+
+.bannerCat {
+    position: relative;
+    height: 120px;
+}
+.bannerCat img {
+      height: 100%;
+    width: 380px;
+}
+
+.bannerCat div {
+    margin-left: -10px;;
+    padding: 0px 20px;
+    position: absolute;
+    width: 100%;
+    height: 100%; display: none;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2;
+}
+
+.bannerCat div button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    opacity: 0.76;
+    background-color: white;
+    box-shadow: 0px 0px 5px rgb(213, 209, 209);
+    cursor: pointer;
+}
+
+.bannerCat:hover div {
+    display: flex;
+}
+
+.bannerCat div button:hover {
+   opacity: 0.88;
+}
+
+.conponCode {
+    padding:14px 0px;
+}
+
+.breadcrumb {
+    padding: 0px 0px 14px 0px;
+    font-size: 14px;
+    display: flex;
+    color: grey;
+    gap: 8px;
+    font-weight: 600;
+
+}
+
+.breadcrumb i {
+    font-size: 11.5px;
+    margin-top: 3.5px;
+}
+
+.breadcrumb span {
+    color: grey !important; 
+}
+
+.breadcrumb .route:last-child span {
+    text-decoration: none;
+    color: rgb(218, 69, 69) !important;
+
+
+}
+
+.breadcrumb .route:last-child i {
+    display: none;
+}
+
+
+
+.catalogies {
+    width: 100%;
+     overflow-x: auto;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+   height:80px;
+   margin: 3px 0px 23px 0px;
+
+
+}
+
+.catalogies div {gap:20px;
+      
+    width:100%;
+    height:100%;
+    display: flex;
+    padding: 12px 20px;
+}
+
+/* lamf sao cos ... 1 hangf */
+
+.catalogies div a {
+   
+    width: 100%;
+    height: 100%;
+    overflow: hidden !important;
+     text-align: center ;
+     padding: 4px 3px;
+    font-size:9px;
+    font-weight:500;
+    width: 85px;
+    height: 31px ;
+    border-radius:15px;
+    background-color: rgb(199, 168, 228);
+    color: brown;
+   
+}
+
+.catalogies div a span {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+     text-overflow: ellipsis;
+     white-space: nowrap;
+    text-align: center ;
+     overflow: hidden !important;
+     margin-top: 4%;
+     margin-bottom: 4%;
+   
+}
+
+.filterAndProduct {
+    height: auto ;
+    width:calc(100vw - 260px);
+    display: flex;
+    gap: 16px;
+}
+
+.fAPLeft {
+    
+    height: auto ;
+    min-height: 300px;
+    width:22%;
+    display: flex;
+    gap: 12px;
+    flex-direction:row;
+    padding: 2px 0px 50px 5px;
+    overflow-y: auto;
+
+    
+
+}
+
+.filter {
+    height : auto ;
+    width:100%;
+}
+
+.filter h6 {
+    font-size: 15px;
+    font-weight: 600;
+    color: rgb(81, 28, 28);
+ 
+   
+}
+
+.filter> div {
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: -22px 5px 20px 0px;
+   
+}
+
+.filter> div span {
+    position: relative;
+    font-size: 10px;
+    font-weight: 500;
+    color: rgb(81, 28, 28);
+    background-color: rgb(235, 214, 214);
+    padding: 4px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.filter> div span:hover {
+    background-color: rgb(199, 168, 228);
+    color: brown;
+}
+
+.filter> div span i {
+    font-size: 4px;
+    right: 3.5px;
+    top: 6px;
+    color: black;
+    position: absolute;
+    isolation: isolate;
+}
+.separator {
+    color: brown;
+    background-color: brown;
+    height:auto;
+    width:5px;
+    border-radius:3px;
+    box-shadow: 3px 0px 6px rgb(235, 214, 214);
+
+
+}
+
+
+.request> ul> li h6 {
+    font-size: 15px;
+    font-weight: 700;
+    color: rgb(50, 40, 40);
+    list-style: none;
+    padding: 3.5px 0px;
+}
+
+.request> ul> li ul {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    margin-left: 10px;
+    padding: 0;;
+   
+}
+
+.request > ul > li ul li {
+  width: 100%;
+  margin: 0 !important;
+  font-size: 13.4px;
+  font-weight: 500;
+  color: rgb(65, 62, 62);
+  list-style: none;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+ 
+}
+/* span chiếm hết chỗ còn lại *    flex-grow: 1;*/
+.request > ul > li ul li span {
+ 
+
+    width: 150px; /*100% ko dược*/ 
+  min-width: 0;   /* QUAN TRỌNG: cho phép co */
+  padding: 0px 2px;
+  overflow: hidden;   /*ko chi x*/      
+  text-overflow: ellipsis;
+  white-space: nowrap;    
+  line-height: 24px;      
+}
+
+/*  hoặc dầ after tạo dấu tick d=giả và cho tịk appearance none */
+
+.conditionSort {
+    width: 100%;
+    height: 30px;
+    margin: 0px 0px 2px 10px;
+    padding: 2px 12px ;
+    display: flex;
+    gap:20px ;
+
+}
+
+.conditionSort h6 {
+    font-weight:700;
+    font-size:16px;
+    color: black;
+
+}
+
+.conditionSort span {
+    font-size: 13px;
+    font-weight: 500;
+    color:gray;
+}
+
+.fAPRight {
+    height: auto ;
+    min-height: 300px;
+    width:75%;
+    padding: 2px 0px 5px 5px;
+    overflow-y: auto;
+    overflow-x: hidden !important;
+}
+
+.fAPRight hr {
+     color: rgb(39, 38, 38);
+    background-color: rgb(119, 116, 116);
+    height:2px;
+    width:100%;
+    border-radius:3px;
+    box-shadow: 3px 0px 6px rgb(235, 214, 214); 
+}
+
+.panelProduct {
+    height: auto ;
+     overflow-y: auto;
+    overflow-x: hidden !important;
+}
+
+.prosInPanel {
+
+    display: flex;
+    padding: 65px 30px 210px 0px;
+    justify-content: start;
+    align-items: end;
+    gap:32px;
+    width: 100%;
+    height:auto;
+    flex-wrap: wrap;
+    min-height: 400px;
+      cursor: grab; 
+    box-sizing: content-box;
+    overflow-x: auto;        
+    scrollbar-width: none; 
+    overflow-y: visible !important;
+       scroll-behavior: auto;
+       /* đổi thanh auto để dùng 2 ngón mượt hơn */
+  -webkit-overflow-scrolling: touch; 
+}
+
+.proIP {
+    width: 23.3% !important;
+} 
+
+
+.proIP .badget {
+    margin-left: 45.5% !important;
+}
+
+.pagination {
+    width:50%;
+    margin-left: 27%;
+    margin-right: 23%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.pagination ul {
+    display : flex ;
+    margin: 0;
+    padding: 0px 10px;
+    width: 100%;
+ 
+}
+
+.pagination ul li {
+    width: 25px;
+    height:25px;
+    border: 1.0px  solid rgb(57, 52, 114);
+    box-shadow: 0px 0px 1px gray;
+    color:rgb(30, 110, 175) ;
+    border-right:none ;
+    display: block;
+    margin: 0;
+    border-radius:1px ;
+    padding: 0px;
+    font-size:13px ;
+    font-weight:500;
+    text-align: center;
+
+}
+
+.pagination ul li:hover {
+    border: 1.0px  solid rgb(63, 60, 100);
+     color:rgb(59, 152, 228) ;
+}
+
+.pagination ul li:last-child {
+    border-right: 1px solid rgb(57, 52, 114);
+}
+
+.introductAndKnowleged {
+    height: auto;
+    margin: 60px 0px;
+}
+
+.introductAndKnowleged > span {
+    font-size : 15 px ; font-weight: 600;
+    color: rgba(97, 96, 96, 0.584);
+    margin: 10px 0px 10px 0px ;
+
+}
+
+.introductAndKnowleged ol {
+     font-size: 21.5px;
+    font-weight:600;
+}
+.introductAndKnowleged ol li h6{
+    margin: 10px 0px 5px 0px;
+    font-size: 20px;
+    font-weight:700;
+
+
+}
+
+.introductAndKnowleged ol li p {
+    margin-left: 15px;
+    color: rgb(98, 96, 96);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    padding: 16px 0px 3px 0px;
+}
+
+.suggestionForYou {
+    margin: 60px 0px 60px 0px;
+
+}
+
+.suggestionForYou h6 {
+    color:rgb(52, 61, 67);
+    font-size: 22px; font-weight: 600;
+
+}
+
+.suggestionForYou ol {
+    color : rgb(67, 65, 65);
+    font-size: 18.5px;
+    font-weight: 600;
+    margin-top:20px ;
+}
+
+.suggestionForYou ol li a {
+    font-size: 17px ;
+    font-weight: 700;
+    margin-left: 8px;
+    color: rgb(98, 16, 16) !important;
+}
+
+.suggestionForYou ol li  {
+    color: grey; 
+    font-size: 13.5px ;
+    margin-left: 2px;
+    font-weight:500;
+}
+
+.extra {
+    width: 80vw;
+    height: auto;
+    margin:50px 0px ;
+    display: flex;
+    justify-content: center;
+}
+
+.extra button {
+    border: none;
+    border-radius: 15px;
+    background-color: #f0be49;
+    color : #ffff;
+    height: 38px;
+    width:115px;
+    font-size: 15px;
+    font-weight:700;
+    text-align: center;
+
+  
+
+
+}
+
+.extra button i {
+    margin-top: 8px;
+}

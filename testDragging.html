@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kéo ngang .featureItems</title>
+  <style>
+    .featureItems {
+      overflow-x: hidden;
+      white-space: nowrap;
+      cursor: grab;
+      border: 2px solid #ccc;
+      padding: 10px;
+      user-select: none;
+      width: 100%;
+      box-sizing: border-box;
+       scroll-behavior: auto;
+       /* đổi thanh auto để dùng 2 ngón mượt hơn */
+  -webkit-overflow-scrolling: touch; 
+    }
+
+    .featureItems:active {
+      cursor: grabbing;
+    }
+
+    .item {
+      display: inline-block;
+      width: 200px;
+      height: 120px;
+      margin-right: 10px;
+      background-color: #f2f2f2;
+      text-align: center;
+      line-height: 120px;
+      border-radius: 8px;
+      font-family: sans-serif;
+      font-weight: bold;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="featureItems">
+    <div class="item">Item 1</div>
+    <div class="item">Item 2</div>
+    <div class="item">Item 3</div>
+    <div class="item">Item 4</div>
+    <div class="item">Item 5</div>
+    <div class="item">Item 6</div>
+    <div class="item">Item 7</div>
+    <div class="item">Item 8</div>
+    <div class="item">Item 9</div>
+    <div class="item">Item 10</div>
+  </div>
+
+  <script>
+    const features = document.querySelector('.featureItems');
+
+    let isDragging = false;
+    let startX;
+    let scrollStart;
+
+    features.addEventListener('pointerdown', (e) => {
+      isDragging = true;
+      features.setPointerCapture(e.pointerId);
+      startX = e.pageX;
+      scrollStart = features.scrollLeft;
+    });
+
+    features.addEventListener('pointermove', (e) => {
+      if (!isDragging) return;
+      const dx = e.pageX - startX;
+      features.scrollLeft = scrollStart - dx;
+    });
+
+    features.addEventListener('pointerup', (e) => {
+      isDragging = false;
+      features.releasePointerCapture(e.pointerId);
+    });
+
+    features.addEventListener('pointerleave', (e) => {
+      isDragging = false;
+    });
+
+
+
+    features.addEventListener('wheel', (e) => {
+  e.preventDefault();
+        console.log('deltaX:', e.deltaX);
+  // Lấy deltaX (cuộn ngang)
+  let deltaX = e.deltaX*1.8;
+  console.log("lướt ngang");
+
+  // Bạn có thể thêm lọc: bỏ qua deltaY nếu cần
+  // let deltaY = e.deltaY;
+
+  // Cộng deltaX vào scrollLeft
+  features.scrollLeft += deltaX;
+}, { passive: false });
+  </script>
+
+</body>
+</html>
